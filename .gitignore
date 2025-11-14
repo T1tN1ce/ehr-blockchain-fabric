@@ -1,0 +1,81 @@
+# MIMIC-IV Data (DO NOT COMMIT)
+data/mimic-iv/
+data/raw/
+data/sampled/
+*.csv
+*.parquet
+
+# Patient Data
+patients/
+admissions/
+*.json.encrypted
+
+# Credentials and Certificates
+*.pem
+*.key
+wallet/
+organizations/*/users/
+organizations/*/msp/keystore/
+
+# Hyperledger Fabric Generated Files
+channel-artifacts/
+*.tar.gz
+*.block
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Docker
+docker-compose-*.yaml
+!docker-compose.yaml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test Results
+test-results/
+coverage/
+.pytest_cache/
+
+# Logs
+logs/
+*.log
+
+# Environment Variables
+.env
+.env.local
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
